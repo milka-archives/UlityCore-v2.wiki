@@ -1,1 +1,1 @@
-Welcome to the UlityCore-v2 wiki!
+Veuillez lire les tutos dans l'ordre
