@@ -17,7 +17,7 @@ Le second argument est optionnel, il indique le répertoire du fichier relatif a
 
 ## Exemples:
 * ``Config kits = new Config("kits", "kits")`` : location du fichier: /plugins/UlityCore/kits/kits.yml
-* ``Data playersData2 = new Data("playersData", "kits")`` : location du fichier: /plugins/UlityCore/kits/playersData.json
+* ``Data playersData2 = new Data("players", "kits")`` : location du fichier: /plugins/UlityCore/kits/players.json
 
 * ``Config kits = new Config( new File() | File )`` : location du fichier: chemin du fichier File
 * ``Data playersData2 = new Data( new File() | File )`` : location du fichier: chemin du fichier File
