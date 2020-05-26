@@ -25,6 +25,7 @@ Le second argument est optionnel, il indique le répertoire du fichier relatif a
 
 
 * ``Temp kits = new Temp()`` : location du fichier: /plugins/UlityCore/data/temps.json
+
 ⚠️ ce fichier se reset à chaque redémarrage du serveur
 
 '
