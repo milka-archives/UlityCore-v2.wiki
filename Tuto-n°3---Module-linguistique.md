@@ -40,20 +40,39 @@ Les méthodes de cette class sont:
 * `getBoolean(Obj, String: exp)` :      Renvoie un booléen en fonction de Obj
 * `getBoolean( String: exp)` :         Renvoie un booléen en fonction de la langue par défaut du serveur
 
+* `prepare( String: exp)` :         Depuis v2.3, renvoie un objet Prepared. Lire ci-dessous.
+
 ## Depuis la v2.3:
+
+#### Description:
+Le but de la création de cette Class est de faciliser le développement et la lecture du code lors de l'utilisation du module linguistique.
+
+Les variables sont plus facile à être ajoutée.
+
+Pour les envoies multiples à plusieurs joueurs, possiblement de différentes langues, l'exp sera et les variables seront définis qu'une seule fois et chaque joueurs recevra le message dans sa langue.
 
 #### Class Prepared:
 
 ``constructor ( exp )``
 
-``prefix ( String )`` --> défini un préfix, comme une couleur, etc ...
+``prefix ( String ) -> this`` --> défini un préfix, comme une couleur, etc ...
 
-``suffix ( String )`` --> défini un suffix, comme un point, etc ...
+``suffix ( String ) -> this`` --> défini un suffix, comme un point, etc ...
 
-``variable (String: variableName, String: remplacement)`` --> défini la variable, au lieu du replaceAll() traditionnel :) 
+``variable (String: variableName, String: remplacement) -> this`` --> défini la variable, au lieu du replaceAll() traditionnel :) 
 
 ``sendPlayer (Player | CommandSender)`` --> envoie l'output au joueur
 
 ``getOutput ()`` --> renvoie le résultat dans la langue du serveur
 
 ``getOutput (String iso | Player | CommandSender)`` --> renvoie le résultat dans la langue selon l'object
+
+#### Exemples:
+
+            Lang.Prepared prepared = Lang.prepare("exemple.commands.giveall.gived")
+                    .variable("amount", "50 000");
+
+            for (Player player : Bukkit.getOnlinePlayers()) {
+                // imaginons un code qui $50 000 à player.
+                prepared.sendPlayer(player);
+            }
