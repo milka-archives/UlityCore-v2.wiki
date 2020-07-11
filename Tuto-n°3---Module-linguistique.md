@@ -25,18 +25,35 @@ Les méthodes de cette class sont:
 
 ℹ️ Obj correspond soit à un String étant la langue en ISO, soit un object player, proxiedPlayer ou soit sender.
 
-* `get( Obj, exp )` :       Renvoie l'expression en fonction de Obj
-* `get( exp )` :            Renvoie l'expression en fonction de la langue par défaut du serveur
+* `get( Obj, String: exp)` :       Renvoie l'expression en fonction de Obj
+* `get( String: exp)` :            Renvoie l'expression en fonction de la langue par défaut du serveur
 
-* `getInt(Obj, exp)` :      Renvoie un entier en fonction de Obj
-* `get( exp )` :            Renvoie un entier en fonction de la langue par défaut du serveur
+* `getInt(Obj, String: exp)` :      Renvoie un entier en fonction de Obj
+* `get( String: exp)` :            Renvoie un entier en fonction de la langue par défaut du serveur
 
-* `getStringArray(Obj, exp)` :      Renvoie un array de type String en fonction de Obj
-* `getStringArray( exp )` :         Renvoie un array de type String en fonction de la langue par défaut du serveur
+* `getStringArray(Obj, String: exp)` :      Renvoie un array de type String en fonction de Obj
+* `getStringArray( String: exp)` :         Renvoie un array de type String en fonction de la langue par défaut du serveur
 
-* `getStringArrayColor(Obj, exp)` :      Renvoie un array de type String formaté de couleurs en fonction de Obj
-* `getStringArrayColor( exp )` :         Renvoie un array de type String formaté de couleurs en fonction de la langue par défaut du serveur
+* `getStringArrayColor(Obj, String: exp)` :      Renvoie un array de type String formaté de couleurs en fonction de Obj
+* `getStringArrayColor( String: exp)` :         Renvoie un array de type String formaté de couleurs en fonction de la langue par défaut du serveur
 
-* `getBoolean(Obj, exp)` :      Renvoie un booléen en fonction de Obj
-* `getBoolean( exp )` :         Renvoie un booléen en fonction de la langue par défaut du serveur
+* `getBoolean(Obj, String: exp)` :      Renvoie un booléen en fonction de Obj
+* `getBoolean( String: exp)` :         Renvoie un booléen en fonction de la langue par défaut du serveur
 
+## Depuis la v2.3:
+
+#### Class Prepared:
+
+``constructor ( exp )``
+
+``prefix ( String )`` --> défini un préfix, comme une couleur, etc ...
+
+``suffix ( String )`` --> défini un suffix, comme un point, etc ...
+
+``variable (String: variableName, String: remplacement)`` --> défini la variable, au lieu du replaceAll() traditionnel :) 
+
+``sendPlayer (Player | CommandSender)`` --> envoie l'output au joueur
+
+``getOutput ()`` --> renvoie le résultat dans la langue du serveur
+
+``getOutput (String iso | Player | CommandSender)`` --> renvoie le résultat dans la langue selon l'object
