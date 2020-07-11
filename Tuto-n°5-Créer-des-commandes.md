@@ -5,7 +5,62 @@
 
 
 
+### Toutes les méthodes:
+``ind`` représente l'indice (le numéro de l'argument) commençant par 0.
 
+Les statuts disponibles: ``SUCCESS, PLAYER_ONLY, SYNTAX, NOPERM, FAILED, STOP``
+
+ ~
+
+ - Checks, renvoie un booléan et renvoie une erreur si **false**
+
+``requirePlayer()`` --> **true** si la personne est un joueur, sinon **false** accompagné d'une erreur automatique pour la console
+
+``requirePermission( perm )`` --> **true** si l'éxécuteur détient la permission, sinon **false** accompagné d'une erreur automatique
+
+ ~ 
+
+ - check si les arguments existent et s'ils correspondent au type:
+
+``arg.is( ind )`` --> si *args[ ind ]* **existe**
+
+``arg.isNumber ( ind )`` --> si *args[ ind ]* est un **nombre**
+
+``arg.isPlayer ( ind )`` --> si *args[ ind ]* est un **joueur connecté**
+
+ ~
+
+ - Récupère la valeur selon le type demandé, null sans erreur si n'existe pas:
+
+``arg.get( ind )`` --> contenu de *args[ ind ]* sous forme de **texte**
+
+``arg.getLong( ind )`` --> contenu de *args[ ind ]* sous forme de nombre en **Long**
+
+``arg.getPlayer( ind )`` --> contenu de *args[ ind ]* sous forme d'un objet **joueur connecté**
+
+ ~
+
+ - Même effet que les check précedants, mais renvoie une erreur automatiquement si **false**:
+
+``arg.require( ind )`` --> **true** si *args[ ind ]* **existe**, sinon **false** et erreur
+
+``arg.requirePlayer( ind )`` --> **true** si *args[ ind ]* est un **joueur connecté**, sinon **false** et erreur
+
+``arg.requirePlayerNoSelf( ind )`` --> **même effet** mais n'accepte pas que le **joueur** soit **égal** au **sender** ( à lui même )
+
+``arg.requireNumber( ind )`` --> **true** si *args[ ind ]* **existe** et est un **nombre**, sinon **false** erreur
+
+ ~
+
+ - autres méthodes:
+
+``arg.inRange( min, max )`` --> **true** si la longueur est **respectée** ( se base sur #length )
+
+``arg.compare( "texte" , "infinie", "et", "au", "dela" )`` --> **true** si texte est **égal** à une des **valeurs entrées** (String...)
+
+``arg.compare( ind , "infinie", "et", "au", "dela" )`` --> **même effet**, mais en remplaçant texte par un argmument
+
+ ~ 
 
 ### Créer une Class de commande:
 
