@@ -17,7 +17,6 @@ Les méthodes de cette class sont:
 * `reloadCore()` : reload les fichiers de langue du Core.
 * `reloadAddons()` : reload les fichiers de langue de tous les Addons.
 * `reloadOneAddon( plugin.getClass() )` : reload les fichiers de langue d'un Addons grace à la class de l'object plugin.
-* `reloadAddons()` : reload les fichiers de langue de tous les Addons.
 
 '
 
