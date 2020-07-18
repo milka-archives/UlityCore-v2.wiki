@@ -48,7 +48,7 @@ Le but de la création de cette Class est de faciliser le développement et la l
 
 Les variables sont plus facile à être ajoutée.
 
-Pour les envoies multiples à plusieurs joueurs, possiblement de différentes langues, l'exp sera et les variables seront définis qu'une seule fois et chaque joueurs recevra le message dans sa langue.
+Pour les envoies multiples à plusieurs joueurs, possiblement de différentes langues, l'exp et les variables seront définis qu'une seule fois et chaque joueurs recevra le message dans sa langue. Les variables peuvent être modifiés au long du code.
 
 #### Class Prepared:
 
